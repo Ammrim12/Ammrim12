@@ -17,6 +17,9 @@
   <a href="https://github.com/Ammrim12">
     <img src="https://img.shields.io/badge/GitHub-Ammrim12-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
+  <a href="https://muse.ai/s/portfolio-acacio-kxr6uxmxsoxcxfqxg/MK6w7rGyiJQ95pvQ-Iaw9o9anL3GDUknmrhFuT00bGM">
+    <img src="https://img.shields.io/badge/Portfólio-Acácio%20Amorim-FF6B35?style=for-the-badge" alt="Portfólio"/>
+  </a>
   <img src="https://img.shields.io/badge/Área-Desenvolvimento%20de%20Software-2F81F7?style=for-the-badge" alt="Desenvolvimento de software"/>
   <img src="https://img.shields.io/badge/Foco-Dados%20e%20Automação-238636?style=for-the-badge" alt="Dados e automação"/>
 </p>
@@ -215,6 +218,12 @@ Busco oportunidades para ampliar minha experiência em tecnologia, especialmente
 <p>
   <a href="https://github.com/Ammrim12">
     <img src="https://img.shields.io/badge/GitHub-Ammrim12-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://muse.ai/s/portfolio-acacio-kxr6uxmxsoxcxfqxg/MK6w7rGyiJQ95pvQ-Iaw9o9anL3GDUknmrhFuT00bGM">
+    <img src="https://img.shields.io/badge/Portfólio-Acácio%20Amorim-FF6B35?style=for-the-badge" alt="Portfólio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/acacioamorimsouza">
+    <img src="https://img.shields.io/badge/LinkedIn-acacioamorimsouza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
